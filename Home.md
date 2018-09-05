@@ -77,14 +77,14 @@ Return: Music / Playlist Array
 ### Get Likes
 ```
 Request: /api/likes?file={FileId}&uid={Owner Id}
-Method: Get
+Method: GET
 Return: Array User Id
 ```
 
 ### Get Unlikes
 ```
 Request: /api/unlikes?file={FileId}&uid={Owner Id}
-Method: Get
+Method: GET
 Return: Array User Id
 ```
 
