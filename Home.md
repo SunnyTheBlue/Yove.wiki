@@ -55,8 +55,8 @@ Header: Authorization - {Token}
 
 ---------Type---------
 0 - Yove Other Sites | { "URL": "", "Artist": "", "Title": "", "Cover": "" }
-0 - Yove | { "URL": "", "Artist": "", "Title": "", "Cover": "" }
-1 - Yove Playlist | 
+1 - Yove | { "uId": 0 (От кого добавляет), "FileId": "", "Artist": "", "Title": "", "Cover": "" }
+2 - Yove Playlist | 
 3 - VK Music | { "URL": "" }
 4 - VK PlayList { "URL": "" }
 ----------------------
