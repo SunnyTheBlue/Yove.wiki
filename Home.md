@@ -78,6 +78,7 @@ Return: Music / Playlist Array
 ```
 Request: /api/likes?file={FileId}&uid={Owner Id}
 Method: GET
+Header: Authorization - {Token}
 Return: Array User Id
 ```
 
@@ -85,7 +86,26 @@ Return: Array User Id
 ```
 Request: /api/unlikes?file={FileId}&uid={Owner Id}
 Method: GET
+Header: Authorization - {Token}
 Return: Array User Id
+```
+
+### Set Likes
+```
+Request: /api/likes?file={FileId}&uid={Owner Id}
+Method: POST
+Params: { "Email": "", "Password": "" }
+Header: Authorization - {Token}
+Return: null
+```
+
+### Set Unlikes
+```
+Request: /api/unlikes?file={FileId}&uid={Owner Id}
+Method: POST
+Params: { "Email": "", "Password": "" }
+Header: Authorization - {Token}
+Return: null
 ```
 
 ### Error Codes
