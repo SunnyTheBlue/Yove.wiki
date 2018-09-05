@@ -18,6 +18,7 @@ Return: { "Token": "", "uId": 0 }
 ```
 Request: /api/search?query={Query}&type=0
 Method: GET
+Header: Authorization - {Token}
 Return: Music Array
 
 ---------Type---------
@@ -33,6 +34,7 @@ Return: Music Array
 Request: /api/play?file={FileId}&uid={Id User file}
 Request: /api/play?url={URL} (Other Sites)
 Method: GET
+Header: Authorization - {Token}
 Return: Music
 ```
 
@@ -41,6 +43,7 @@ Return: Music
 Request: /api/images?file={Cover}
 Request: /api/images?url={URL} (Other Sites)
 Method: GET
+Header: Authorization - {Token}
 Return: Image
 ```
 
@@ -48,6 +51,7 @@ Return: Image
 ```
 Request: /api/music?type=0
 Method: POST
+Header: Authorization - {Token}
 
 ---------Type---------
 0 - Yove Other Sites | { "URL": "", "Artist": "", "Title": "", "Cover": "" }
@@ -62,6 +66,7 @@ Method: POST
 ```
 Request: /api/music?type=0&uid=0
 Method: GET
+Header: Authorization - {Token}
 Return: Music / Playlist Array
 
 ---------Type---------
