@@ -43,7 +43,6 @@ Return: Music
 Request: /api/images?file={Cover}
 Request: /api/images?url={URL} (Other Sites)
 Method: GET
-Header: Authorization - {Token}
 Return: Image
 ```
 
