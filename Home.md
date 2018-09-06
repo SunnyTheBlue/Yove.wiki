@@ -94,18 +94,16 @@ Return: Array User Id
 ```
 Request: /api/likes?id={MusicId}
 Method: POST
-Params: { "Email": "", "Password": "" }
 Header: Authorization - {Token}
-Return: null
+Return: Array User Id
 ```
 
 ### Set Unlikes
 ```
 Request: /api/likes?id={MusicId}
 Method: POST
-Params: { "Email": "", "Password": "" }
 Header: Authorization - {Token}
-Return: null
+Return: Array User Id
 ```
 
 ### Error Codes
