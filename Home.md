@@ -31,8 +31,8 @@ Return: Music Array
 
 ### Play
 ```
-Request: /api/play?file={FileId}&uid={Id User file}
-Request: /api/play?url={URL} (Other Sites)
+Request: /api/play?id={MusicId}
+Request: /api/play?url={URL}
 Method: GET
 Header: Authorization - {Token}
 Return: Music
@@ -40,8 +40,8 @@ Return: Music
 
 ### Images
 ```
-Request: /api/images?file={Cover}
-Request: /api/images?url={URL} (Other Sites)
+Request: /api/images?id={Cover}
+Request: /api/images?url={URL}
 Method: GET
 Return: Image
 ```
@@ -54,8 +54,8 @@ Header: Authorization - {Token}
 
 ---------Type---------
 0 - Yove Other Sites | { "URL": "", "Artist": "", "Title": "", "Cover": "" }
-1 - Yove | { "uId": 0 (От кого добавляет), "FileId": "", "Artist": "", "Title": "", "Cover": "" }
-2 - Yove Playlist | {"uId": 0 (От кого добавляет) ,"Author": "","Title": "","Cover": "","List": [{"FileId": "","Artist": "","Title": "","Cover": ""}]}
+1 - Yove | { "MusicId": "", "Artist": "", "Title": "", "Cover": "" }
+2 - Yove Playlist | { "ListId": "","Author": "","Title": "","Cover": "" }
 3 - VK Music | { "URL": "" }
 4 - VK PlayList { "URL": "" }
 ----------------------
@@ -76,7 +76,7 @@ Return: Music / Playlist Array
 
 ### Get Likes
 ```
-Request: /api/likes?file={FileId}&uid={Owner Id}
+Request: /api/likes?id={MusicId}
 Method: GET
 Header: Authorization - {Token}
 Return: Array User Id
@@ -84,7 +84,7 @@ Return: Array User Id
 
 ### Get Unlikes
 ```
-Request: /api/unlikes?file={FileId}&uid={Owner Id}
+Request: /api/likes?id={MusicId}
 Method: GET
 Header: Authorization - {Token}
 Return: Array User Id
@@ -92,7 +92,7 @@ Return: Array User Id
 
 ### Set Likes
 ```
-Request: /api/likes?file={FileId}&uid={Owner Id}
+Request: /api/likes?id={MusicId}
 Method: POST
 Params: { "Email": "", "Password": "" }
 Header: Authorization - {Token}
@@ -101,7 +101,7 @@ Return: null
 
 ### Set Unlikes
 ```
-Request: /api/unlikes?file={FileId}&uid={Owner Id}
+Request: /api/likes?id={MusicId}
 Method: POST
 Params: { "Email": "", "Password": "" }
 Header: Authorization - {Token}
