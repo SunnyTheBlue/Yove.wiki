@@ -106,6 +106,14 @@ Header: Authorization - {Token}
 Return: Array User Id
 ```
 
+### User
+```
+Request: /api/user?uid=0
+Method: Get
+Header: Authorization - {Token}
+Return: User Info
+```
+
 ### Error Codes
 
 | Code | Value |
